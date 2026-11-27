@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · Hearth &amp; Ledger</title>
+<meta name="description" content="Hearth & Ledger — a household budget site for the Rivera family: November income, spending, budgets, bills, savings goals and insights, all in one place. Works offline, from its own files.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span><b id="brand-name">Hearth &amp; Ledger</b><small id="brand-sub">The Rivera Household · November 2026</small></span>
+    </a>
+    <nav id="nav" aria-label="Sections">
+      <a href="#/">Dashboard</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/bills">Bills</a>
+      <a href="#/insights">Insights</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="wrap foot">
+  <p><b>Hearth &amp; Ledger</b> — a demo household budget. Figures are the Rivera family's invented November 2026 numbers; your edits are saved in this browser only, nothing leaves it. <button id="reset-demo" class="btn tiny" type="button">Reset the demo data</button></p>
+  <p class="fine">Made for the make.fun “Make the best household budget site” bounty. No accounts, no tracking, no network requests — the site runs entirely from its own files.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
